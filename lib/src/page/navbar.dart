@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:mobile_skripsi/src/page/profil.dart';
 import 'package:mobile_skripsi/src/page/ai.dart';
+import 'package:mobile_skripsi/src/page/makan.dart';
 
 class Navbar extends StatefulWidget {
   const Navbar({super.key});
@@ -16,7 +17,7 @@ class NavbarpageState extends State<Navbar> {
   final List<Widget> pages = const [
     profil(),
     AiPage(),
-    _PlaceholderTab(title: 'Makanan', icon: Icons.restaurant),
+    Makan(),
     _PlaceholderTab(title: 'Panduan', icon: Icons.menu_book),
     _PlaceholderTab(title: 'Pengaturan', icon: Icons.settings),
   ];
